@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دیجی‌کالای مائده</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="./node_modules/swiper/swiper-bundle.min.css">
+</head>
+<body>
+  <header class="header-top">
+    <div class="logo">
+      <img src="./images/digikala.svg" alt="لوگو">
+    </div>
+
+    <div class="search">
+      <input type="text" placeholder="جستجو">
+    </div>
+
+    <div class="header-actions">
+      <img src="./images/bell.png" class="icon-img" alt="اعلان‌ها">
+      <div class="login">
+        <button>
+          <img src="./images/log-in.png" alt="ورود">
+          ورود / ثبت‌نام
+        </button>
+      </div>
+      <img src="./images/cart.png" class="icon-img" alt="سبد خرید">
+      <div class="city-select-header">
+        <img src="./images/loc.png" alt="لوکیشن">
+        <span>شهر خود را انتخاب کنید</span>
+      </div>
+    </div>
+  </header>
+  <nav class="header-menu">
+    <ul>
+      <li class="has-submenu">
+        <img src="./images/menu.png" alt="دسته‌بندی" class="menu-icon">
+        <span>دسته‌بندی کالاها</span>
+        <div class="submenu">
+          <ul>
+            <li><img src="./images/digital.png" alt=""> دیجیتال</li>
+            <li><img src="./images/laptop.png" alt=""> موبایل و تبلت</li>
+            <li><img src="./images/sofa.png" alt=""> لوازم خانگی</li>
+            <li><img src="./images/tshirt.png" alt=""> مد و پوشاک</li>
+            <li><img src="./images/arayesh.png" alt=""> زیبایی و سلامت</li>
+            <li><img src="./images/travel.png" alt=""> ورزش و سفر</li>
+            <li><img src="./images/car.png" alt=""> خودرو و ابزار</li>
+            <li><img src="./images/food.png" alt=""> سوپرمارکت</li>
+            <li>کودک و نوزاد</li>
+            <li>فرهنگ و هنر</li>
+            <li>کتاب و مجله</li>
+            <li>سرگرمی و بازی</li>
+            <li>محصولات ویژه</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <img src="./images/svgexport-5.svg" alt="شگفت‌انگیزها" class="menu-icon">
+        شگفت‌انگیزها
+      </li>
+
+      <li>
+        <img src="./images/supermarket.png" alt="سوپرمارکت" class="menu-icon">
+        سوپرمارکت
+      </li>
+      <li>
+        <img src="./images/gold.png" alt="طلای دیجیتال" class="menu-icon">
+        طلای دیجیتال
+      </li>
+      <li>
+        <img src="./images/svgexport-6.svg" alt="پرفروش‌ترین‌ها" class="menu-icon">
+        پرفروش‌ترین‌ها
+      </li>
+      <li>سوالی دارید؟</li>
+      <li class="sell">در دیجی‌کالا بفروشید!</li>
+    </ul>
+  </nav>
+  <section class="stories">
+    <div class="arrow arrow-left">&#10094;</div>
+    <div class="arrow arrow-right">&#10095;</div>
+
+    <div class="stories-container">
+      <div class="story"><img src="./images/moshaver.jpg" alt=""><p>مشاوره خرید</p></div>
+      <div class="story"><img src="./images/story2.jpg" alt=""><p>ترفند خرید با متر</p></div>
+      <div class="story"><img src="./images/story3.jpg" alt=""><p>شارژر iPhone</p></div>
+      <div class="story"><img src="./images/story4.jpg" alt=""><p>پاییز و زمستان</p></div>
+      <div class="story"><img src="./images/story5.jpg" alt=""><p>پایه لپ‌تاپ</p></div>
+      <div class="story"><img src="./images/story6.jpg" alt=""><p>اسپرسو ساز تمیز کن</p></div>
+      <div class="story"><img src="./images/story7.jpg" alt=""><p>صحبت کن</p></div>
+      <div class="story"><img src="./images/story8.jpg" alt=""><p>لوکس بودن </p></div>
+      <div class="story"><img src="./images/story9.jpg" alt=""><p>کت پاییزی</p></div>
+      <div class="story"><img src="./images/story10.jpg" alt=""><p>معمولی</p></div>
+      <div class="story"><img src="./images/story11.jpg" alt=""><p>راهنمای خرید</p></div>
+      <div class="story"><img src="./images/story12.jpg" alt=""><p>هزینه کمتر</p></div>
+      <div class="story"><img src="./images/story13.jpg" alt=""><p>یوز</p></div>
+      <div class="story"><img src="./images/story14.jpg" alt=""><p>محصولات ویژه</p></div>
+    </div>
+  </section>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {});
+  </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+<section class="banner-slider">
+  <div class="swiper myBannerSwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./images/item1.gif"></div>
+      <div class="swiper-slide"><img src="./images/item2.gif"></div>
+      <div class="swiper-slide"><img src="./images/item3.webp"></div>
+      <div class="swiper-slide"><img src="./images/item4.webp"></div>
+      <div class="swiper-slide"><img src="./images/item5.webp"></div>
+      <div class="swiper-slide"><img src="./images/item6.webp"></div>
+      <div class="swiper-slide"><img src="./images/item7.gif"></div>
+      <div class="swiper-slide"><img src="./images/item8.webp"></div>
+      <div class="swiper-slide"><img src="./images/item9.gif"></div>
+      <div class="swiper-slide"><img src="./images/item10.webp"></div>
+      <div class="swiper-slide"><img src="./images/item11.webp"></div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+</section>
+  <section class="services">
+    <ul>
+      <li><span class="icon"><img src="./images/super.png" alt="سوپرمارکت"></span><span>سوپرمارکت</span></li>
+      <li><span class="icon"><img src="./images/goold.png" alt="طلای دیجیتال"></span><span>طلای دیجیتال</span></li>
+      <li><span class="icon"><img src="./images/etbar.png" alt="دریافت اعتبار"></span><span>دریافت اعتبار</span></li>
+      <li><span class="icon"><img src="./images/variz.png" alt="واریز شگفت‌انگیز"></span><span>واریز شگفت‌انگیز</span></li>
+      <li><span class="icon"><img src="./images/kharid.png" alt="خرید با وام بانکی"></span><span>خرید با وام بانکی</span></li>
+      <li><span class="icon"><img src="./images/goldfiziki.jpg" alt="طلا فیزیکی با تخفیف"></span><span>طلا فیزیکی با تخفیف</span></li>
+      <li><span class="icon"><img src="./images/takhfif.png" alt="تخفیف بومی‌محلی"></span><span>تخفیف بومی‌محلی</span></li>
+      <li><span class="icon"><img src="./images/plus.png" alt="اشتراک پلاس"></span><span>اشتراک پلاس</span></li>
+      <li><span class="icon"><img src="./images/iphone.png" alt="خرید آیفون"></span><span>خرید آیفون</span></li>
+      <li><span class="icon"><img src="./images/more.png" alt="بیشتر"></span><span>بیشتر</span></li>
+    </ul>
+  </section>
+</section>
+<section class="slider2">
+  <div class="slider2-wrapper">
+    <div class="digikala-box">
+
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide shegeft">
+            <a href="#">
+              <img src="./images/شگفت انگیز.svg" alt="" class="img1">
+              <div>
+                <span>06</span>:<span>21</span>:<span>15</span>
+              </div>
+              <img src="./images/شگفت انگیز-1.svg" alt="" class="img2">
+              <span> مشاهده همه
+                <img src="./images/svgexport-23 (1).svg" alt="">
+              </span>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <div class="boxSlid">
+              <a href="#">
+                <img src="./images/mobile.webp" alt="">
+                <p class="title">گوشی موبایل سامسونگ مدل Galaxy A36</p>
+                <div class="price-box">
+                  <div class="discount">۲٪</div>
+                  <div class="price">
+                    <span>11,000,000</span>
+                    <img src="./images/svgexport-15.svg" alt="تومان" class="toman-icon">
+                  </div>
+                </div>
+                <span class="old-price">12,000,000</span>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="boxSlid">
+              <a href="#">
+                <img src="./images/galaxy.webp" alt="">
+                <p class="title">گوشی موبایل سامسونگ مدل Galaxy A36</p>
+                <div class="price-box">
+                  <div class="discount">۳٪</div>
+                  <div class="price">
+                    <span>10,700,000</span>
+                    <img src="./images/svgexport-15.svg" alt="تومان" class="toman-icon">
+                  </div>
+                </div>
+                <span class="old-price">11,000,000</span>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="boxSlid">
+              <a href="#">
+                <img src="./images/tekno.webp" alt="">
+                <p class="title">گوشی موبایل تکنو</p>
+                <div class="price-box">
+                  <div class="discount">۴٪</div>
+                  <div class="price">
+                    <span>10,500,000</span>
+                    <img src="./images/svgexport-15.svg" alt="تومان" class="toman-icon">
+                  </div>
+                </div>
+                <span class="old-price">15,000,000</span>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="boxSlid">
+              <a href="#">
+                <img src="./images/jorab.webp" alt="">
+                <p class="title">جوراب مردانه</p>
+                <div class="price-box">
+                  <div class="discount">۵٪</div>
+                  <div class="price">
+                    <span>10,400,000</span>
+                    <img src="./images/svgexport-15.svg" alt="تومان" class="toman-icon">
+                  </div>
+                </div>
+                <span class="old-price">66,000,000</span>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="boxSlid">
+              <a href="#">
+                <img src="./images/lito.webp" alt="">
+                <p class="title">هندزفری لیتو</p>
+                <div class="price-box">
+                  <div class="discount">۶٪</div>
+                  <div class="price">
+                    <span>13,300,000</span>
+                    <img src="./images/svgexport-15.svg" alt="تومان" class="toman-icon">
+                  </div>
+                </div>
+                <span class="old-price">17,000,000</span>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="boxSlid">
+              <a href="#">
+                <img src="./images/bluetooth.webp" alt="">
+                <p class="title">هدفون بلوتوثی</p>
+                <div class="price-box">
+                  <div class="discount">۲٪</div>
+                  <div class="price">
+                    <span>16,900,000</span>
+                    <img src="./images/svgexport-15.svg" alt="تومان" class="toman-icon">
+                  </div>
+                </div>
+                <span class="old-price">10,000,000</span>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="boxSlid">
+              <a href="#">
+                <img src="./images/saat.webp" alt="">
+                <p class="title">ساعت مچی</p>
+                <div class="price-box">
+                  <div class="discount">۸٪</div>
+                  <div class="price">
+                    <span>22,800,000</span>
+                    <img src="./images/svgexport-15.svg" alt="تومان" class="toman-icon">
+                  </div>
+                </div>
+                <span class="old-price">13,000,000</span>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="boxSlid">
+              <a href="#">
+                <img src="./images/loptop.webp" alt="">
+                <p class="title">لپ‌تاپ ایسوس</p>
+                <div class="price-box">
+                  <div class="discount">۴٪</div>
+                  <div class="price">
+                    <span>33,600,000</span>
+                    <img src="./images/svgexport-15.svg" alt="تومان" class="toman-icon">
+                  </div>
+                </div>
+                <span class="old-price">42,000,000</span>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="boxSlid">
+              <a href="#">
+                <img src="./images/hoshmand.webp" alt="">
+                <p class="title">ساعت هوشمند</p>
+                <div class="price-box">
+                  <div class="discount">۲٪</div>
+                  <div class="price">
+                    <span>10,900,000</span>
+                    <img src="./images/svgexport-15.svg" alt="تومان" class="toman-icon">
+                  </div>
+                </div>
+                <span class="old-price">12,000,000</span>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="boxSlid">
+              <a href="#">
+                <img src="./images/kolah.webp" alt="">
+                <p class="title">کلاه موتور سیکلت</p>
+                <div class="price-box">
+                  <div class="discount">۶٪</div>
+                  <div class="price">
+                    <span>3,400,000</span>
+                    <img src="./images/svgexport-15.svg" alt="تومان" class="toman-icon">
+                  </div>
+                </div>
+                <span class="old-price">4,000,000</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-button-next">
+          <img src="./images/svgexport-9.svg" alt="فلش راست">
+        </div>
+        <div class="swiper-button-prev">
+          <img src="./images/svgexport-10.svg" alt="فلش چپ">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<div class="gallery">
+  <img src="./images/gallery1.webp" alt="">
+  <img src="./images/gallery1.webp" alt="">
+  <img src="./images/gallery1.webp" alt="">
+  <img src="./images/gallery1.webp" alt="">
+</div>
+<div class="my-gallery">
+  <img src="./images/fersh1.webp" alt="عکس 1" class="first-img">
+  <div class="icon-text">
+    <img src="./images/svgexport-16.svg" alt="آیکون" class="icon">
+    <p class="text1">تا ۵۵٪ تخفیف</p>
+  </div>
+  <div class="small-group">
+    <div class="small-box">
+      <img src="./images/kalleh.webp" alt="عکس 4" class="small">
+      <p class="takhfif">55٪</p>
+    </div>
+    <div class="small-box">
+      <img src="./images/kalleh.webp" alt="عکس 5" class="small">
+      <p class="takhfif">50٪</p>
+    </div>
+    <div class="small-box">
+      <img src="./images/kalleh.webp" alt="عکس 6" class="small">
+      <p class="takhfif">50٪</p>
+    </div>
+    <div class="small-box">
+      <img src="./images/kalleh.webp" alt="عکس 7" class="small">
+      <p class="takhfif">50٪</p>
+    </div>
+    <div class="small-box">
+      <img src="./images/kalleh.webp" alt="عکس 8" class="small">
+      <p class="takhfif">50٪</p>
+    </div>
+    <div class="small-box">
+      <img src="./images/kalleh.webp" alt="عکس 9" class="small">
+      <p class="takhfif">50٪</p>
+    </div>
+  </div>
+</div>
+<div class="gallerymaede-wrapper">
+  <div class="gallerymaede">
+    <img src="./images/post.webp" alt="عکس 1">
+    <img src="./images/post.webp" alt="عکس 2">
+    <img src="./images/post.webp" alt="عکس 3">
+    <img src="./images/post.webp" alt="عکس 4">
+  </div>
+</div>
+<div class="kharid">
+  <h2>خرید بر اساس دسته‌بندی</h2>
+  <div class="dastebandi-container">
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>موبایل</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>لپ‌تاپ</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>هدفون</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>ساعت</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>تبلت</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>تلویزیون</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>دوربین</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>گوشی</p></div>
+  </div>
+  <div class="dastebandi-container">
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>مودم</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>پرینتر</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>کیبورد</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>ماوس</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>هارد</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>رم</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>مانیتور</p></div>
+    <div class="dastebandiitem"><img src="./images/dastebandi.jpg" alt=""><p>کارت صدا</p></div>
+  </div>
+</div>
+
+<div class="berand-box">
+  <div class="berand-title">محبوب‌ترین برندها</div>
+
+  <div class="berand-row">
+    <div class="item"><img src="./images/pril.png" alt=""></div>
+    <div class="item"><img src="./images/persil.png" alt=""></div>
+    <div class="item"><img src="./images/mashhad.jpg" alt=""></div>
+    <div class="item"><img src="./images/pino.jpg" alt=""></div>
+    <div class="item"><img src="./images/x.jpg" alt=""></div>
+    <div class="item"><img src="./images/mybaby.png" alt=""></div>
+    <div class="item"><img src="./images/dove.jpg" alt=""></div>
+    <div class="item"><img src="./images/daevo.jpg" alt=""></div>
+    <div class="item"><img src="./images/tch.jpg" alt=""></div>
+  </div>
+</div>
+<div class="card-main">>
+  <div class="card-section">
+    <h3>گوشی موبایل</h3>
+   <p class="title">بر اساس سلیقه شما</p>
+    <ul class="list">
+      <li><img src="./images/apple.jpg" alt=""></li>
+      <li><img src="./images/apple.jpg" alt=""></li>
+      <li><img src="./images/apple.jpg" alt=""></li>
+      <li><img src="./images/apple.jpg" alt=""></li>
+    </ul>
+    <a href="#" class="view">مشاهده</a>
+  </div>
+  <div class="card-section">
+    <h3>کیف و کاور گوشی</h3>
+    <p class="title">بر اساس سلیقه شما</p>
+    <ul class="list">
+      <li><img src="./images/ghab.jpg" alt=""></li>
+      <li><img src="./images/ghab.jpg" alt=""></li>
+      <li><img src="./images/ghab.jpg" alt=""></li>
+      <li><img src="./images/ghab.jpg" alt=""></li>
+    </ul>
+    <a href="#" class="view">مشاهده</a>
+  </div>
+  <div class="card-section">
+    <h3>هدفون، هدست و هندزفری</h3>
+  <p class="title">بر اساس سلیقه شما</p>
+    <ul class="list">
+      <li><img src="./images/airpod.jpg" alt=""></li>
+      <li><img src="./images/airpod.jpg" alt=""></li>
+      <li><img src="./images/airpod.jpg" alt=""></li>
+      <li><img src="./images/airpod.jpg" alt=""></li>
+    </ul>
+    <a href="#" class="view">مشاهده</a>
+  </div>
+  <div class="card-section">
+    <h3>کنسول خانگی</h3>
+    <p class="title">بر اساس سلیقه شما</p>
+
+    <ul class="list">
+      <li><img src="./images/ps.jpg" alt=""></li>
+      <li><img src="./images/ps.jpg" alt=""></li>
+      <li><img src="./images/ps.jpg" alt=""></li>
+      <li><img src="./images/ps.jpg" alt=""></li>
+    </ul>
+    <a href="#" class="view">مشاهده</a>
+  </div>
+</div>
+<div class="new-card">
+  <div class="new-card-section">
+    <h3>ساعت هوشمند</h3>
+    <p class="title">بر اساس سلیقه شما</p>
+    <ul class="list">
+      <li><img src="./images/applewatch.jpg" alt=""></li>
+      <li><img src="./images/applewatch.jpg" alt=""></li>
+      <li><img src="./images/applewatch.jpg" alt=""></li>
+      <li><img src="./images/applewatch.jpg" alt=""></li>
+    </ul>
+    <a href="#" class="view">مشاهده</a>
+  </div>
+  <div class="new-card-section">
+    <h3>لپ تاپ و الترابوک</h3>
+    <p class="title">بر اساس سلیقه شما</p>
+    <ul class="list">
+      <li><img src="./images/macbook.jpg" alt=""></li>
+      <li><img src="./images/macbook.jpg" alt=""></li>
+      <li><img src="./images/macbook.jpg" alt=""></li>
+      <li><img src="./images/macbook.jpg" alt=""></li>
+    </ul>
+    <a href="#" class="view">مشاهده</a>
+  </div>
+  <div class="new-card-section">
+    <h3>بازی آموزشی</h3>
+    <p class="title">بر اساس سلیقه شما</p>
+    <ul class="list">
+      <li><img src="./images/game.jpg" alt=""></li>
+      <li><img src="./images/game.jpg" alt=""></li>
+      <li><img src="./images/game.jpg" alt=""></li>
+      <li><img src="./images/game.jpg" alt=""></li>
+    </ul>
+    <a href="#" class="view">مشاهده</a>
+  </div>
+  <div class="new-card-section">
+    <h3>کرم آبرسان و مرطوب کننده</h3>
+    <p class="title">بر اساس سلیقه شما</p>
+    <ul class="list">
+      <li><img src="./images/abresan.jpg" alt=""></li>
+      <li><img src="./images/abresan.jpg" alt=""></li>
+      <li><img src="./images/abresan.jpg" alt=""></li>
+      <li><img src="./images/abresan.jpg" alt=""></li>
+    </ul>
+    <a href="#" class="view">مشاهده</a>
+  </div>
+</div>
+
+<div class="image">
+  <img src="./images/back.webp" alt="عکس جدید">
+</div>
+
+
+<div class="gallery-section">
+  <div class="gallery-header">
+    <h2>خواندنی‌ها</h2>
+    <p class="description">مطالب بیشتر در دیجی‌کالا مگ</p>
+  </div>
+  
+  <div class="gallery-images">
+    <div class="gallery-item">
+      <img src="./images/hava.webp" alt="محصول 1">
+      <p>۴ دستگاه تصفیه هوا با بیشترین ارزش خرید در بلک فرایدی دیجی کالا</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="./images/hava.webp" alt="محصول 2">
+      <p>جدیدترین ساعت مچی مردانه که در بلک فرایدی دیجی کالا ارزش خرید دارد</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="./images/hava.webp" alt="محصول 3">
+      <p>هزینه ارسال دیجی‌کالا در ۹ استان رایگان شد</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="./images/hava.webp" alt="محصول 4">
+      <p>پرفروش‌ترین ماشین‌های اصلاح براون با بیشترین تخفیف...</p>
+    </div>
+  </div>
+</div>
+
+<div class="chat-icon">
+  <img src="./images/svgexport-25.svg" alt="چت آنلاین">
+</div>
+
+<div class="supermarket">
+  سوپرمارکت‌
+</div>
+
+<div class="header-main">
+  <div class="logo-support">
+    <div class="logo-digi">
+      <img src="./images/digikala.svg" alt="لوگو">
+    </div>
+    <div class="support-info">
+      <span>تلفن پشتیبانی ۶۱۹۳۰۰۰۰ - ۰۲۱</span>
+      <span>۰۲۱-۹۱۰۰۰۱۰۰</span>
+      <span>۷ روز هفته، ۲۴ ساعته پاسخگوی شما هستیم</span>
+    </div>
+  </div>
+  <div class="top-right-box">
+    <span class="text">برگشت به بالا</span>
+    <img src="./images/svgexport-26.svg" alt="آیکون بالا" class="icon">
+  </div>
+</div>
+<div class="features-section">
+
+  <div class="feature-item">
+    <img src="./images/اﻣﮑﺎن ﺗﺤﻮﯾﻞ اﮐﺴﭙﺮس.svg" alt="آیکون 1">
+    <p class="short-text">اﻣﮑﺎن ﺗﺤﻮﯾﻞ اﮐﺴﭙﺮس</p>
+    <h1 class="big-text">با دیجی‌کالا</h1>
+    <ul class="feature-list">
+      <li>اتاق خبر</li>
+      <li>دیجی‌کالا فروش در</li>
+      <li>تماس با دیجی‌کالا</li>
+    </ul>
+  </div>
+
+  <div class="feature-item">
+    <img src="./images/امکان پرداخت در محل.svg" alt="آیکون 2">
+    <p class="short-text">امکان پرداخت در محل</p>
+    <h1 class="big-text">خدمات مشتریان</h1>
+    <ul class="feature-list">
+      <li>پاسخ به پرسش‌های متداول</li>
+      <li>رویه‌های بازگرداندن کالا</li>
+      <li>شرایط استفاده</li>
+    </ul>
+  </div>
+
+  <div class="feature-item">
+    <img src="./images/۷ روز ﻫﻔﺘﻪ، ۲۴ ﺳﺎﻋﺘﻪ.svg" alt="آیکون 3">
+    <p class="short-text">۷ روز ﻫﻔﺘﻪ، ۲۴ ﺳﺎﻋﺘﻪ</p>
+    <h1 class="big-text">راهنمای خرید از دیجی‌کالا</h1>
+    <ul class="feature-list">
+      <li>نحوه ثبت سفارش</li>
+      <li>رویه ارسال سفارش</li>
+      <li>شیوه‌های پرداخت</li>
+    </ul>
+  </div>
+
+  <div class="feature-item">
+    <img src="./images/هفت روز ضمانت بازگشت کالا.svg" alt="آیکون 4">
+    <p class="short-text">هفت روز ضمانت بازگشت کالا</p>
+    <h1 class="big-text">راهنمای خرید از دیجی‌کالا</h1>
+    <ul class="feature-list">
+      <li>حریم خصوصی</li>
+      <li>گزارش باگ</li>
+      <li>شرایط استفاده</li>
+    </ul>
+  </div>
+
+  <div class="feature-item">
+    <img src="./images/ﺿﻤﺎﻧﺖ اﺻﻞ ﺑﻮدن ﮐﺎﻟﺎ.svg" alt="">
+    <p class="short-text">ضمانت اصل بودن کالا</p>
+    <h1 class="big-text">همراه ما باشید!</h1>
+
+    <ul class="feature-icons">
+      <li><img src="./images/svgexport-27.svg"></li>
+      <li><img src="./images/svgexport-28.svg"></li>
+      <li><img src="./images/svgexport-29.svg"></li>
+      <li><img src="./images/svgexport-30.svg"></li>
+    </ul>
+
+    <div class="subscribe-box">
+      <label class="subscribe-text">ایمیل خود را وارد کنید:</label>
+      <input type="email" class="email-input" placeholder="ثبت ایمیل">
+    </div>
+  </div>
+
+</div>
+<div class="main-section">
+  <div class="text-section">
+    <h2>دیجی کالا؛ بزرگترین فروشگاه اینترنتی ایران</h2>
+    <h4>دیجی کالا سال‌ها است که به انتخاب اول بسیاری از خریداران اینترنتی تبدیل شده است. دیجی کالا به عنوان بزرگ‌ترین و معتبرترین فروشگاه آنلاین ایران، شناخته‌شده‌ترین فروشگاه نیز محسوب می‌شود.</h4>
+  </div>
+  <div class="cards-section">
+    <div class="card">
+      <img src="./images/sapra.webp" alt="محصول 1" class="card-img">
+    </div>
+    <div class="card">
+      <img src="./images/kasbokar.webp" alt="محصول 2" class="card-img">
+    </div>
+    <div class="card">
+      <img src="./images/sapra.webp" alt="محصول 3" class="card-img">
+    </div>
+    <div class="card">
+      <img src="./images/rezi.webp" alt="محصول 4" class="card-img">
+    </div>
+  </div>
+
+</div>
+
+<div class="navar-bar">
+  <div class="left-side">
+    <img src="./images/digikala.svg" alt="Logo" class="logo">
+    <div class="text">
+      <h2>دانلود اپلیکیشن دیجی کالا</h2>
+    </div>
+  </div>
+  <ul class="feature-icons">
+    <li><img src="./images/coffe-bazzar.svg" alt="آیکون 1"></li>
+    <li><img src="./images/myket.svg" alt="آیکون 2"></li>
+    <li><img src="./images/sib-app.svg" alt="آیکون 3"></li>
+    <li><img src="./images/more.png" alt="آیکون 4"></li>
+  </ul>
+</div>
+
+<div class="gallery-end-box">
+  <div class="end-gallery">
+    <img src="./images/mag.svg" alt="عکس 1">
+    <img src="./images/mag.svg" alt="عکس 2">
+    <img src="./images/mag.svg" alt="عکس 3">
+    <img src="./images/mag.svg" alt="عکس 4">
+    <img src="./images/mag.svg" alt="عکس 5">
+    <img src="./images/mag.svg" alt="عکس 6">
+    <img src="./images/mag.svg" alt="عکس 7">
+    <img src="./images/mag.svg" alt="عکس 8">
+  </div>
+ <div class="joda-konande"></div>
+  <div class="end-gallery">
+    <img src="./images/mag.svg" alt="عکس 9">
+    <img src="./images/mag.svg" alt="عکس 10">
+    <img src="./images/mag.svg" alt="عکس 11">
+    <img src="./images/mag.svg" alt="عکس 12">
+    <img src="./images/mag.svg" alt="عکس 13">
+    <img src="./images/mag.svg" alt="عکس 14">
+    <img src="./images/mag.svg" alt="عکس 15">
+    <img src="./images/mag.svg" alt="عکس 16">
+  </div>
+</div>
+</div>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 8,
+      spaceBetween: 10,
+      freeMode: true,
+      grabCursor: true,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      pagination: {
+        el: ".swiper-pagination",
+      },
+      mousewheel: true,
+      keyboard: true,
+    });
+  </script>
+</body>
+</html>
